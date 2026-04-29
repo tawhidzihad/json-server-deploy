@@ -1,0 +1,21 @@
+{
+	"products": [
+		{ "id": 1, "name": "Wireless Mouse", "price": 750 },
+		{ "id": 2, "name": "Mechanical Keyboard", "price": 2500 },
+		{ "id": 3, "name": "USB-C Charger", "price": 1200 },
+		{ "id": 4, "name": "Laptop Stand", "price": 900 },
+		{ "id": 5, "name": "Bluetooth Headphones", "price": 3200 },
+		{ "id": 6, "name": "Webcam HD", "price": 1800 },
+		{ "id": 7, "name": "External Hard Drive", "price": 5500 },
+		{ "id": 8, "name": "Gaming Mouse Pad", "price": 600 },
+		{ "id": 9, "name": "Smartphone Holder", "price": 450 },
+		{ "id": 10, "name": "Portable Speaker", "price": 2100 }
+	],
+
+	"customer": [
+		{ "name": "Tawhid 1", "age": 25 },
+		{ "name": "Tawhid 2", "age": 26 },
+		{ "name": "Tawhid 3", "age": 27 },
+		{ "name": "Tawhid 4", "age": 40 }
+	]
+}
